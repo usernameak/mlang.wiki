@@ -12,6 +12,6 @@ This is used to call functions.
 
 Examples:
 
-    a(10)
-    b(450, 48)
-    c(a(3), 45)
+    a(10);
+    b(450, 48);
+    c(a(3), 45);
